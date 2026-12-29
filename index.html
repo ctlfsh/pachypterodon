@@ -133,6 +133,32 @@
       opacity: .35;
     }
 
+    /* ── SAY THEIR NAMES ─────────────────────────────────────── */
+    .say-wrap { max-width: 1080px; margin: 0 auto; padding: 14px 24px; text-align: center; }
+
+    .say-title {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .say-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 32px;
+      list-style: none;
+      font-size: .9rem;
+      line-height: 1.35;
+    }
+
+    .say-list b { display: block; font-weight: 800; }
+    .say-dino b    { color: #B85B10; }
+    .say-reptile b { color: var(--green-dark); }
+    .say-marine b  { color: #0A7070; }
+    .say-mashup b  { color: var(--purple); }
+
     /* ── MEET THE GROUPS ─────────────────────────────────────── */
     .meet-wrap {
       background: linear-gradient(180deg, var(--cream) 0%, var(--parchment) 100%);
@@ -548,6 +574,8 @@
     /* ── RESPONSIVE ──────────────────────────────────────────── */
     @media (max-width: 760px) {
       .hero { padding: 50px 20px 90px; }
+      .say-wrap { padding: 12px 16px; }
+      .say-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; font-size: .8rem; }
       .poem-layout { flex-direction: column; }
       .audio-panel { flex: 1; width: 100%; }
       table.compare th, table.compare td { padding: 10px 9px; }
@@ -577,6 +605,18 @@
 </header>
 
 
+<!-- ══════════ SAY THEIR NAMES ══════════ -->
+<section class="say-wrap">
+  <h2 class="say-title">🗣️ How to Say Their Names</h2>
+  <ul class="say-list">
+    <li class="say-dino"><b>Pachycephalosaurus</b> PAK-ee-SEF-uh-lo-SOR-us</li>
+    <li class="say-reptile"><b>Quetzalcoatlus</b> KET-sul-ko-AT-lus</li>
+    <li class="say-marine"><b>Mosasaurus</b> MO-suh-SOR-us</li>
+    <li class="say-mashup"><b>Pachypterodon</b> PAK-ee-TAIR-uh-don</li>
+  </ul>
+</section>
+
+
 <!-- ══════════ MEET THE GROUPS ══════════ -->
 <div class="meet-wrap">
   <section class="section">
@@ -601,7 +641,7 @@
         </div>
         <div class="card-label">Example</div>
         <h3>Quetzalcoatlus!</h3>
-        <p>Flying reptiles called pterosaurs ruled the skies — but they were <strong>NOT</strong> dinosaurs! They were close cousins. The Quetzalcoatlus is the largest flying animal ever known, with a wingspan up to <strong>36 feet</strong> — as wide as a small airplane — and stood as tall as a giraffe on the ground!</p>
+        <p>Flying reptiles called pterosaurs ruled the skies — but they were <strong>NOT</strong> dinosaurs! They were close cousins. The Quetzalcoatlus is the largest flying animal ever known, with a wingspan up to <strong>40 feet</strong> — as wide as a small airplane — and stood as tall as a giraffe on the ground!</p>
         <span class="badge">☁️ Sky Flyers</span>
       </div>
 
@@ -740,9 +780,8 @@
           <span class="aicon">🎵</span>
           <h4>Listen to the Poem!</h4>
           <p class="audio-hint">Turn up the volume and enjoy!</p>
-          <!-- TODO: replace "poem.mp3" with your actual audio file name/path -->
           <audio controls>
-            <source src="poem.mp3" type="audio/mpeg">
+            <source src="poem.m4a" type="audio/mp4">
             Your browser doesn't support audio — try a different browser!
           </audio>
         </div>
